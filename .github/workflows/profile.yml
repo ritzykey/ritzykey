@@ -1,0 +1,35 @@
+name: Refresh profile statistics
+on:
+  schedule:
+    - cron: '0 0 * * *' # 03:00 in Istanbul (UTC+3)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - name: Read public statistics and render card
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile.py
+      - name: Publish only changed statistics
+        run: |
+          git add -- README.md assets/activity.svg
+          if git diff --cached --quiet; then
+            echo "Statistics unchanged."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public GitHub statistics'
+          git push origin HEAD:main
