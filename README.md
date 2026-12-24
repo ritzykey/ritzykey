@@ -2,6 +2,8 @@
 
 I work on financial systems, with a focus on treasury and derivatives. I turn business rules into automated tests and investigate where the results diverge from what a customer sees.
 
+**Email** &middot; [frknozbek54@gmail.com](mailto:frknozbek54@gmail.com)
+
 <p align="center">
 <img src="assets/java.svg" alt="Java" title="Java" width="36" height="36"> &nbsp; <img src="assets/typescript.svg" alt="TypeScript" title="TypeScript" width="36" height="36"> &nbsp; <img src="assets/javascript.svg" alt="JavaScript" title="JavaScript" width="36" height="36"> &nbsp; <img src="assets/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36"> &nbsp; <img src="assets/playwright.svg" alt="Playwright" title="Playwright" width="36" height="36"> &nbsp; <img src="assets/selenium.svg" alt="Selenium" title="Selenium" width="36" height="36"> &nbsp; <img src="assets/react.svg" alt="React" title="React" width="36" height="36"> &nbsp; <img src="assets/spring.svg" alt="Spring" title="Spring" width="36" height="36"> &nbsp; <img src="assets/nextjs.svg" alt="Next.js" title="Next.js" width="36" height="36"> &nbsp; <img src="assets/docker.svg" alt="Docker" title="Docker" width="36" height="36"> &nbsp; <img src="assets/git.svg" alt="Git" title="Git" width="36" height="36"> &nbsp; <img src="assets/githubactions.svg" alt="GitHub Actions" title="GitHub Actions" width="36" height="36"> &nbsp;
 </p>
