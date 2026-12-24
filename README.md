@@ -18,7 +18,7 @@ What if both accounts are the same? The demo bank accepts the transfer. I docume
 
 - **Bruno** · [Reproduced a Windows startup issue](https://github.com/usebruno/bruno/issues/10412) and [proposed a fix](https://github.com/usebruno/bruno/pull/10327) for port detection in colored terminal output.
 
-[![16 merged pull requests across 5 external repositories. Primary languages across 17 public non-fork repositories with a detected language — Dart 5, Java 5, TypeScript 3, JavaScript 2, Python 2.](assets/activity.svg)](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aritzykey+-user%3Aritzykey)
+[![16 merged pull requests across 5 external repositories. Primary languages across 18 public non-fork repositories with a detected language — Dart 5, Java 5, Python 3, TypeScript 3, JavaScript 2.](assets/activity.svg)](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aritzykey+-user%3Aritzykey)
 
 <sub>GitHub snapshot · 24 Dec 2026 · Repositories without a detected language are excluded from the chart.</sub>
 

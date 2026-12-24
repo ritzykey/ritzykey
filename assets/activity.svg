@@ -3,11 +3,15 @@
 <g fill="#77ead6" font-size="42" font-weight="700"><text x="32" y="60">16</text><text x="240" y="60">5</text></g>
 <g fill="#dae7f6" font-size="19"><text x="32" y="97">Merged PRs</text><text x="240" y="97">External repos</text></g>
 <path d="M195 26v78M424 26v78" stroke="#385267"/>
-<text x="460" y="38" font-size="18" fill="#dae7f6">Primary languages · 17 public, non-fork repos</text>
-<path d="M460 63h148" stroke="#73d9ff" stroke-width="12"/>
-<path d="M608 63h148" stroke="#f19b66" stroke-width="12"/>
-<path d="M756 63h89" stroke="#6794fd" stroke-width="12"/>
-<path d="M845 63h59" stroke="#ffe475" stroke-width="12"/>
-<path d="M904 63h59" stroke="#bc9bfa" stroke-width="12"/>
-<g font-size="17" font-weight="600"><text x="460" y="100" fill="#73d9ff">Dart 5</text><text x="543" y="100" fill="#f19b66">Java 5</text><text x="625" y="100" fill="#80adff">TypeScript 3</text><text x="754" y="100" fill="#ffe475">JavaScript 2</text><text x="879" y="100" fill="#cfb7ff">Python 2</text></g>
+<text x="460" y="38" font-size="18" fill="#dae7f6">Primary languages · 18 public, non-fork repos</text>
+<path d="M460 63H600" stroke="#73d9ff" stroke-width="12"/>
+<path d="M600 63H739" stroke="#f19b66" stroke-width="12"/>
+<path d="M739 63H823" stroke="#80adff" stroke-width="12"/>
+<path d="M823 63H907" stroke="#ffe475" stroke-width="12"/>
+<path d="M907 63H963" stroke="#cfb7ff" stroke-width="12"/>
+<text x="460" y="100" font-size="17" font-weight="600" fill="#73d9ff" textLength="60" lengthAdjust="spacingAndGlyphs">Dart 5</text>
+<text x="535" y="100" font-size="17" font-weight="600" fill="#f19b66" textLength="60" lengthAdjust="spacingAndGlyphs">Java 5</text>
+<text x="609" y="100" font-size="17" font-weight="600" fill="#80adff" textLength="78" lengthAdjust="spacingAndGlyphs">Python 3</text>
+<text x="702" y="100" font-size="17" font-weight="600" fill="#ffe475" textLength="116" lengthAdjust="spacingAndGlyphs">TypeScript 3</text>
+<text x="833" y="100" font-size="17" font-weight="600" fill="#cfb7ff" textLength="116" lengthAdjust="spacingAndGlyphs">JavaScript 2</text>
 </svg>
