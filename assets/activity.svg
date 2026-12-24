@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="130" viewBox="0 0 1000 130" font-family="Segoe UI,Arial,sans-serif">
+<rect width="1000" height="130" rx="14" fill="#10263b"/>
+<g fill="#77ead6" font-size="42" font-weight="700"><text x="32" y="60">16</text><text x="240" y="60">5</text></g>
+<g fill="#dae7f6" font-size="19"><text x="32" y="97">Merged PRs</text><text x="240" y="97">External repos</text></g>
+<path d="M195 26v78M424 26v78" stroke="#385267"/>
+<text x="460" y="38" font-size="18" fill="#dae7f6">Primary languages · 17 public, non-fork repos</text>
+<path d="M460 63h148" stroke="#73d9ff" stroke-width="12"/>
+<path d="M608 63h148" stroke="#f19b66" stroke-width="12"/>
+<path d="M756 63h89" stroke="#6794fd" stroke-width="12"/>
+<path d="M845 63h59" stroke="#ffe475" stroke-width="12"/>
+<path d="M904 63h59" stroke="#bc9bfa" stroke-width="12"/>
+<g font-size="17" font-weight="600"><text x="460" y="100" fill="#73d9ff">Dart 5</text><text x="543" y="100" fill="#f19b66">Java 5</text><text x="625" y="100" fill="#80adff">TypeScript 3</text><text x="754" y="100" fill="#ffe475">JavaScript 2</text><text x="879" y="100" fill="#cfb7ff">Python 2</text></g>
+</svg>

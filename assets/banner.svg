@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="208" viewBox="0 0 1000 208" font-family="Segoe UI,Arial,sans-serif">
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#0B1931"/><stop offset="1" stop-color="#0B414E"/></linearGradient>
+<pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#87e9ed" opacity=".24"/></pattern>
+</defs>
+<rect width="1000" height="208" rx="16" fill="url(#bg)"/>
+<rect x="560" width="440" height="208" rx="16" fill="url(#grid)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M646 55H721C773 55 792 153 844 153H946m-14-14 14 14-14 14" stroke="#5FAAF9" stroke-width="4"/>
+<path d="M646 153H721C773 153 792 55 844 55H946m-14-14 14 14-14 14" stroke="#5FE8CD" stroke-width="4"/>
+<circle cx="636" cy="55" r="9" stroke="#5FAAF9" stroke-width="3"/>
+<circle cx="636" cy="153" r="9" stroke="#5FE8CD" stroke-width="3"/>
+<circle cx="782" cy="104" r="27" fill="#0c3143" stroke="#8cf4e0" stroke-width="2"/>
+<path d="M771 104l8 8 15-17" stroke="#8cf4e0" stroke-width="4"/>
+</g>
+<text x="43" y="49" font-size="17" fill="#78EBD5" font-weight="700" letter-spacing="3">FINANCIAL SYSTEMS</text>
+<text x="40" y="119" fill="white" font-size="61" font-weight="700" letter-spacing="-2">Furkan Özbek</text>
+<text x="43" y="166" fill="#d3e6f9" font-size="24">Treasury &amp; Derivatives · Test Automation</text>
+</svg>
